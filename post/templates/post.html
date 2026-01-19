@@ -1,0 +1,12 @@
+ {% extends "base.html" %}
+ {% load static%}
+{% block css%} 
+<link rel="stylesheet" type="text/css" href="{% static 'post.css' %}">
+{% endblock css%}
+ {% block title %}
+ post.html
+ {% endblock title %}
+{%block body%}
+ <h1>{{your_post.title}}</h1>
+ <p>{{your_post.content}}</p
+{% endblock body%}

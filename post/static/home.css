@@ -1,0 +1,93 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0fd9d6, #1fa2ff);
+    min-height: 100vh;
+    padding: 40px 80px;
+    color: #222;
+}
+
+/* Home link */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Page heading */
+h1:first-of-type {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #0b1c2d;
+}
+
+/* Post container */
+.post {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover animation */
+.post:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Post title */
+.post h1 {
+    font-size: 26px;
+    font-weight: 600;
+    color: #1fa2ff;
+    margin-bottom: 10px;
+}
+
+/* Title hover */
+.post h1:hover {
+    color: #0b1c2d;
+    text-decoration: underline;
+}
+
+/* Post content */
+.post p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #444;
+}
+
+/* No post message */
+.no-post {
+    font-size: 28px;
+    font-weight: 500;
+    color: #ffffff;
+    text-align: center;
+    margin-top: 80px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    h1:first-of-type {
+        font-size: 32px;
+    }
+
+    .post h1 {
+        font-size: 22px;
+    }
+}
